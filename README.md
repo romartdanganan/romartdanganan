@@ -1,0 +1,45 @@
+# Hi, I’m Romart, a computer science and AI graduate in Wellington.
+
+I build software and AI tools, and I like finding out why something is slow or confusing and making it simpler. What interests me most is where technology, data, business processes and financial risk meet.
+
+**[Website](https://romart-danganan.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/romart-danganan)** &nbsp;·&nbsp; **[Email](mailto:romartdanganan@gmail.com)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/wellington-dark.svg">
+  <img src="images/wellington-light.svg" width="100%" alt="The hills around Wellington, drawn as a single line">
+</picture>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="46%"><a href="https://fix-the-process.vercel.app/"><img src="https://romart-danganan.vercel.app/img/fix-the-process.webp" width="400" alt="Two bars compare how long loans took with how long they would take after a change"></a></td>
+    <td><h3>Fix the Process</h3><p>Why does a bank loan take 18 days to approve? This uses a real bank’s public records of 31,509 applications. Three in four approved loans were held up by missing documents. Change how the process works and it estimates how much waiting that would save.</p><p><a href="https://fix-the-process.vercel.app/">Try it</a></p></td>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://romart-danganan.vercel.app/first-home-plan/"><img src="https://romart-danganan.vercel.app/img/first-home-plan-2.webp" width="400" alt="The planner showing a made-up example: first home around Dec 2029, at 28"></a></td>
+    <td><h3>First home plan</h3><p>When could you buy your first home? This free planner for New Zealand works out a likely date from your pay, savings and deposit, and shows what’s holding it back.</p><p><a href="https://romart-danganan.vercel.app/first-home-plan/">Try it</a></p></td>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://romart-danganan.vercel.app/flood-risk/"><img src="https://romart-danganan.vercel.app/img/flood-risk.webp" width="400" alt="A bar chart of what storms would cost insurers today, with 2023 towering over the rest"></a></td>
+    <td><h3>Flood risk in New Zealand</h3><p>Counted in today’s prices and homes, the storms of 2023 cost insurers more than four times as much as any other year since 1968. Pick your region to see what a big flood could do there.</p><p><a href="https://romart-danganan.vercel.app/flood-risk/">Try it</a></p></td>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://github.com/romartdanganan/few-shot-segmentation"><img src="images/few-shot-segmentation.svg" width="400" alt="Show it one mug, and it finds the mug in a new picture"></a></td>
+    <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://itil-service-desk.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
+    <td><h3>Service desk simulator</h3><p>Sit down at an IT analyst’s computer. The phone rings, you ask questions to find out what’s wrong, then fix it with working versions of the tools IT teams use. There are 18 practice calls, and you don’t need an account.</p><p><a href="https://itil-service-desk.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/itil-service-desk">Code</a></p></td>
+  </tr>
+</table>
+
+## More code
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [Dead Keys](https://github.com/romartdanganan/dead-keys) | A typing and shooting game with three missions and a boss, made in a team of four | Godot |
+| [Trading research framework](https://github.com/romartdanganan/nz-quant-trading-framework) | Finds trading strategies and tests them hard, with New Zealand tax and exchange costs. Most get rejected | Python |
+| [Pets classifier](https://github.com/romartdanganan/Pets-Classifier-CNN-vs-ViT) | Two kinds of image model built from scratch and compared across 17 experiments | PyTorch |
+| [Continual learning and RAG](https://github.com/romartdanganan/AIML335-Continual-Learning-RAG) | Why a model forgets old lessons when it learns new ones, and how little it needs to review to remember | Python |
+| [Log analyzer](https://github.com/romartdanganan/log-analyzer) | A small C program that finds errors in log files, behind a web API | C, Flask, Docker |

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 372" role="img" aria-label="Show it one mug, and it finds the mug in a new picture">
+<rect x="1" y="1" width="654" height="370" rx="6" fill="#fff" stroke="#deddd6" stroke-width="1.5"/>
+<g fill="none" stroke="#1b1b19" stroke-width="1.75"><path d="M36 76h196v196H36zM292 76h328v196H292zM36 226h196M292 226h328"/>
+<g transform="translate(314 184)"><path d="M8 42 0 0h52l-8 42zM26 0C24-28 8-40-2-44c0 24 10 38 28 44M26 0c0-34 10-52 26-60 4 28-6 48-26 60"/></g>
+<g transform="translate(506 184)"><path d="M0 28h88v14H0zM8 14h76v14H8zM4 0h70v14H4z"/></g></g>
+<g stroke="#d7301f" fill="#d7301f"><g transform="translate(92 154)"><path d="M0 0h62v58a14 14 0 0 1-14 14H14A14 14 0 0 1 0 58Z"/><path fill="none" stroke-width="9" d="M62 14h6a13 13 0 0 1 13 13v4a13 13 0 0 1-13 13h-6"/></g>
+<g transform="translate(410 168) scale(.8)"><path d="M0 0h62v58a14 14 0 0 1-14 14H14A14 14 0 0 1 0 58Z"/><path fill="none" stroke-width="9" d="M62 14h6a13 13 0 0 1 13 13v4a13 13 0 0 1-13 13h-6"/></g></g>
+<g fill="#66655f" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17"><text x="36" y="308">Show it one mug</text><text x="292" y="308">It finds the mug in a new picture</text></g></svg>
