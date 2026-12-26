@@ -43,7 +43,7 @@ I build software and AI tools, and I like finding out why something is slow or c
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
 | [Dead Keys](https://github.com/romartdanganan/dead-keys) | A typing and shooting game with three missions and a boss, made in a team of four | Godot |
-| [Trading research framework](https://github.com/romartdanganan/nz-quant-trading-framework) | Finds trading strategies and tests them hard, with New Zealand tax and exchange costs. Most get rejected | Python |
+| [Trading research framework](https://github.com/romartdanganan/nz-quant-trading-framework) | Finds trading strategies and tests them hard, with New Zealand tax and exchange costs. Of 49 tried so far, 46 were rejected | Python |
 | [Pets classifier](https://github.com/romartdanganan/Pets-Classifier-CNN-vs-ViT) | Two kinds of image model built from scratch and compared across 17 experiments | PyTorch |
 | [Continual learning and RAG](https://github.com/romartdanganan/AIML335-Continual-Learning-RAG) | Why a model forgets old lessons when it learns new ones, and how little it needs to review to remember | Python |
-| [Log analyzer](https://github.com/romartdanganan/log-analyzer) | A small C program that finds errors in log files, behind a web API | C, Flask, Docker |
+| [Log analyzer](https://github.com/romartdanganan/log-analyzer) | Shows what went wrong in a log file: which errors keep repeating, and when. The reading is done in C, about 2.6 times faster than in Python | C, Flask, Docker |
