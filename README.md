@@ -33,8 +33,8 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Analyst week</h3><p>I wanted to practise being an analyst, so I made up an outdoor shop with problems to solve. Try seven jobs, from data and fraud to credit risk and product: question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
   </tr>
   <tr>
-    <td width="46%"><a href="https://itil-service-desk.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
-    <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make practising easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, find out what’s wrong and fix it with working versions of the tools IT teams use. There are 18 practice calls, and you don’t need an account.</p><p><a href="https://itil-service-desk.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
+    <td width="46%"><a href="https://service-desk-shift.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
+    <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make practising easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, find out what’s wrong and fix it with working versions of the tools IT teams use. There are 18 practice calls, and you don’t need an account.</p><p><a href="https://service-desk-shift.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
   </tr>
 </table>
 
