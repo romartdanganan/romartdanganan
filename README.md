@@ -33,6 +33,10 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Analyst week</h3><p>I wanted to practise being an analyst, so I made up an outdoor shop with problems to solve. Try seven jobs, from data and fraud to credit risk and product: question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
   </tr>
   <tr>
+    <td width="46%"><a href="https://romart-danganan.vercel.app/dead-keys/"><img src="https://romart-danganan.vercel.app/img/dead-keys.webp" width="400" alt="Zombie cats and a zombie dog walk towards a sandbag base, each with a word to type"></a></td>
+    <td><h3>Dead Keys</h3><p>I like being able to type fast, so I came up with a game built around it, and three classmates joined me to make it for a university course. Type the words over the zombies to load your gun, then aim and shoot before they reach your wall. I’ve kept improving it since, and it now plays in your browser.</p><p><a href="https://romart-danganan.vercel.app/dead-keys/">Play it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/dead-keys">Code</a></p></td>
+  </tr>
+  <tr>
     <td width="46%"><a href="https://service-desk-shift.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
     <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make practising easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, find out what’s wrong and fix it with working versions of the tools IT teams use. There are 18 practice calls, and you don’t need an account.</p><p><a href="https://service-desk-shift.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
   </tr>
@@ -42,7 +46,6 @@ I build software and AI tools, and I like finding out why something is slow or c
 
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
-| [Dead Keys](https://github.com/romartdanganan/dead-keys) | A typing and shooting game with three missions and a boss. I made it with three classmates for a university course | Godot |
 | [Pets classifier](https://github.com/romartdanganan/Pets-Classifier-CNN-vs-ViT) | I built two kinds of image model from scratch for a computer vision course, then ran 17 experiments to see what mattered | PyTorch |
 | [Continual learning and RAG](https://github.com/romartdanganan/AIML335-Continual-Learning-RAG) | University coursework on why a model forgets old lessons when it learns new ones, and how little it needs to review to remember | Python |
 | [Log analyzer](https://github.com/romartdanganan/log-analyzer) | A practice project from my uni days, to improve my skills and build something useful. It shows which errors keep repeating in a log file, and when. The reading is done in C, about 2.6 times faster than in Python | C, Flask, Docker |
