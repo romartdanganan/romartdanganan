@@ -14,11 +14,11 @@ I build software and AI tools, and I like finding out why something is slow or c
 <table>
   <tr>
     <td width="46%"><a href="https://fix-the-process.vercel.app/"><img src="https://romart-danganan.vercel.app/img/fix-the-process.webp" width="400" alt="Two bars compare how long loans took with how long they would take after a change"></a></td>
-    <td><h3>Fix the Process</h3><p>Why does a bank loan take 18 days to approve? This uses a real bank’s public records of 31,509 applications. Three in four approved loans were held up by missing documents. Change how the process works and it estimates how much waiting that would save.</p><p><a href="https://fix-the-process.vercel.app/">Try it</a></p></td>
+    <td><h3>Fix the Process</h3><p>I made this to practise analyst skills on real data: a bank’s public records of 31,509 loan applications. Approval took 18 days, and three in four approved loans were held up by missing documents. Change how the process works and it estimates how much waiting that would save.</p><p><a href="https://fix-the-process.vercel.app/">Try it</a></p></td>
   </tr>
   <tr>
     <td width="46%"><a href="https://romart-danganan.vercel.app/first-home-plan/"><img src="https://romart-danganan.vercel.app/img/first-home-plan-2.webp" width="400" alt="The planner showing a made-up example: first home around Dec 2029, at 28"></a></td>
-    <td><h3>First home plan</h3><p>When could you buy your first home? This free planner for New Zealand works out a likely date from your pay, savings and deposit, and shows what’s holding it back.</p><p><a href="https://romart-danganan.vercel.app/first-home-plan/">Try it</a></p></td>
+    <td><h3>First home plan</h3><p>I like to plan ahead, and my main goal is to own a home before I’m 30, so I built this to help me get there. It works out when you could buy your first home in New Zealand from your pay, savings and deposit, and shows what’s holding it back.</p><p><a href="https://romart-danganan.vercel.app/first-home-plan/">Try it</a></p></td>
   </tr>
   <tr>
     <td width="46%"><a href="https://romart-danganan.vercel.app/flood-risk/"><img src="https://romart-danganan.vercel.app/img/flood-risk.webp" width="400" alt="A bar chart of what storms would cost insurers today, with 2023 towering over the rest"></a></td>
@@ -26,11 +26,11 @@ I build software and AI tools, and I like finding out why something is slow or c
   </tr>
   <tr>
     <td width="46%"><a href="https://github.com/romartdanganan/few-shot-segmentation"><img src="images/few-shot-segmentation.svg" width="400" alt="Show it one mug, and it finds the mug in a new picture"></a></td>
-    <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
+    <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? For my final university project I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
   </tr>
   <tr>
     <td width="46%"><a href="https://romart-danganan.vercel.app/analyst-week/"><img src="https://romart-danganan.vercel.app/img/analyst-week.webp" width="400" alt="A database query and a chart of daily orders, beside a sheet of notes with the checked facts highlighted"></a></td>
-    <td><h3>Analyst week</h3><p>Try seven analyst jobs at a made-up outdoor shop: data, business, fraud, operational risk, credit risk, commercial and product. Question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
+    <td><h3>Analyst week</h3><p>I wanted to practise being an analyst, so I made up an outdoor shop with problems to solve. Try seven jobs, from data and fraud to credit risk and product: question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
   </tr>
   <tr>
     <td width="46%"><a href="https://itil-service-desk.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
@@ -42,8 +42,8 @@ I build software and AI tools, and I like finding out why something is slow or c
 
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
-| [Dead Keys](https://github.com/romartdanganan/dead-keys) | A typing and shooting game with three missions and a boss, made in a team of four | Godot |
+| [Dead Keys](https://github.com/romartdanganan/dead-keys) | A typing and shooting game with three missions and a boss. I made it with three classmates for a university course | Godot |
 | [Trading research framework](https://github.com/romartdanganan/nz-quant-trading-framework) | Finds trading strategies and tests them hard, with New Zealand tax and exchange costs. Of 49 tried so far, 46 were rejected | Python |
-| [Pets classifier](https://github.com/romartdanganan/Pets-Classifier-CNN-vs-ViT) | Two kinds of image model built from scratch and compared across 17 experiments | PyTorch |
-| [Continual learning and RAG](https://github.com/romartdanganan/AIML335-Continual-Learning-RAG) | Why a model forgets old lessons when it learns new ones, and how little it needs to review to remember | Python |
+| [Pets classifier](https://github.com/romartdanganan/Pets-Classifier-CNN-vs-ViT) | I built two kinds of image model from scratch for a computer vision course, then ran 17 experiments to see what mattered | PyTorch |
+| [Continual learning and RAG](https://github.com/romartdanganan/AIML335-Continual-Learning-RAG) | University coursework on why a model forgets old lessons when it learns new ones, and how little it needs to review to remember | Python |
 | [Log analyzer](https://github.com/romartdanganan/log-analyzer) | Shows what went wrong in a log file: which errors keep repeating, and when. The reading is done in C, about 2.6 times faster than in Python | C, Flask, Docker |
