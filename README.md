@@ -30,7 +30,7 @@ I build software and AI tools, and I like finding out why something is slow or c
   </tr>
   <tr>
     <td width="46%"><a href="https://romart-danganan.vercel.app/analyst-week/"><img src="https://romart-danganan.vercel.app/img/analyst-week.webp" width="400" alt="A database query and a chart of daily orders, beside a sheet of notes with the checked facts highlighted"></a></td>
-    <td><h3>Analyst week</h3><p>Try five analyst jobs in a week at a made-up outdoor shop: data, business, fraud, operational risk and credit risk. Question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
+    <td><h3>Analyst week</h3><p>Try seven analyst jobs at a made-up outdoor shop: data, business, fraud, operational risk, credit risk, commercial and product. Question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
   </tr>
   <tr>
     <td width="46%"><a href="https://itil-service-desk.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
