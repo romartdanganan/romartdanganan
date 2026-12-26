@@ -26,7 +26,7 @@ I build software and AI tools, and I like finding out why something is slow or c
   </tr>
   <tr>
     <td width="46%"><a href="https://github.com/romartdanganan/few-shot-segmentation"><img src="images/few-shot-segmentation.svg" width="400" alt="Show it one mug, and it finds the mug in a new picture"></a></td>
-    <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? For my final university project I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
+    <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? For a university research project I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
   </tr>
   <tr>
     <td width="46%"><a href="https://romart-danganan.vercel.app/analyst-week/"><img src="https://romart-danganan.vercel.app/img/analyst-week.webp" width="400" alt="A database query and a chart of daily orders, beside a sheet of notes with the checked facts highlighted"></a></td>
