@@ -29,6 +29,10 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
   </tr>
   <tr>
+    <td width="46%"><a href="https://romart-danganan.vercel.app/analyst-week/"><img src="https://romart-danganan.vercel.app/img/analyst-week.webp" width="400" alt="A database query and a chart of daily orders, beside a sheet of notes with the checked facts highlighted"></a></td>
+    <td><h3>Analyst week</h3><p>Try five analyst jobs in a week at a made-up outdoor shop: data, business, fraud, operational risk and credit risk. Question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
+  </tr>
+  <tr>
     <td width="46%"><a href="https://itil-service-desk.vercel.app/"><img src="https://romart-danganan.vercel.app/img/service-desk-call.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
     <td><h3>Service desk simulator</h3><p>Sit down at an IT analyst’s computer. The phone rings, you ask questions to find out what’s wrong, then fix it with working versions of the tools IT teams use. There are 18 practice calls, and you don’t need an account.</p><p><a href="https://itil-service-desk.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/itil-service-desk">Code</a></p></td>
   </tr>
