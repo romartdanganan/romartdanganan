@@ -33,7 +33,7 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Analyst week</h3><p>I wanted to build my analyst skills, so I made up an outdoor shop with problems to solve. Try seven jobs, from data and fraud to credit risk and product: question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://romart-danganan.vercel.app/analyst-week/">Try it</a></p></td>
   </tr>
   <tr>
-    <td width="46%"><a href="https://romart-danganan.vercel.app/dead-keys/"><img src="https://romart-danganan.vercel.app/img/dead-keys.webp" width="400" alt="Zombie cats and a zombie dog walk towards a sandbag base, each with a word to type"></a></td>
+    <td width="46%"><a href="https://romart-danganan.vercel.app/dead-keys/"><img src="https://romart-danganan.vercel.app/img/dead-keys-game.webp" width="400" alt="Zombie cats, a zombie dog and a huge zombie close in on a sandbag base, each with a word to type"></a></td>
     <td><h3>Dead Keys</h3><p>I like being able to type fast, so I came up with a game built around it, and three classmates joined me to make it for a university course. Type the words over the zombies to load your gun, then aim and shoot before they reach your wall. I’ve kept improving it since, and it now plays in your browser.</p><p><a href="https://romart-danganan.vercel.app/dead-keys/">Play it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/dead-keys">Code</a></p></td>
   </tr>
   <tr>
