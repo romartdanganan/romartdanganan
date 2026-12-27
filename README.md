@@ -38,7 +38,7 @@ I build software and AI tools, and I like finding out why something is slow or c
   </tr>
   <tr>
     <td width="46%"><a href="https://service-desk-shift.vercel.app/"><img src="images/service-desk-shift.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
-    <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make learning them easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, find out what’s wrong and fix it with working versions of the tools IT teams use. There are 18 practice calls, and you don’t need an account.</p><p><a href="https://service-desk-shift.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
+    <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make learning them easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, find out what’s wrong and fix it with working versions of the tools IT teams use. There are more than 20 practice calls, and you don’t need an account.</p><p><a href="https://service-desk-shift.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
   </tr>
 </table>
 
