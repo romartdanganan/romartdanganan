@@ -37,8 +37,8 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Dead Keys</h3><p>I like being able to type fast, so I came up with a game built around it, and three classmates joined me to make it for a university course. Type the words over the zombies to load your gun, then aim and shoot before they reach your wall. I’ve kept improving it since, and it now plays in your browser.</p><p><a href="https://www.romartdanganan.com/dead-keys/">Play it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/dead-keys">Code</a></p></td>
   </tr>
   <tr>
-    <td width="46%"><a href="https://service-desk-shift.vercel.app/"><img src="images/service-desk-shift.webp" width="400" alt="The simulator with an incoming call from Harper Nguyen"></a></td>
-    <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make learning them easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, find out what’s wrong and fix it with working versions of the tools IT teams use. There are more than 20 practice calls, and you don’t need an account.</p><p><a href="https://service-desk-shift.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
+    <td width="46%"><a href="https://service-desk-shift.vercel.app/"><img src="images/service-desk-shift.webp" width="400" alt="A desk with two screens, one with no signal, and the cables between them to check"></a></td>
+    <td><h3>Service Desk Shift</h3><p>I wanted to improve my IT skills, and to make learning them easy and simple for anyone. Sit down at an IT analyst’s computer, answer the phone, and fix what’s wrong with working versions of the tools IT teams use. Or leave your desk and find the faulty cable or part by hand. There are more than 20 practice calls, and you don’t need an account.</p><p><a href="https://service-desk-shift.vercel.app/">Try it</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/service-desk-shift">Code</a></p></td>
   </tr>
 </table>
 
