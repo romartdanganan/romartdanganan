@@ -17,7 +17,7 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Fix the Process</h3><p>I made this to build my analyst skills on real data: a bank’s public records of 31,509 loan applications. Approval took 18 days, and three in four approved loans were held up by missing documents. Change how the process works and it estimates how much waiting that would save.</p><p><a href="https://fix-the-process.vercel.app/">Try it</a></p></td>
   </tr>
   <tr>
-    <td width="46%"><a href="https://www.romartdanganan.com/first-home-plan/"><img src="images/first-home-plan.webp" width="400" alt="The planner showing a made-up example: first home around Dec 2029, at 28"></a></td>
+    <td width="46%"><a href="https://www.romartdanganan.com/first-home-plan/"><img src="images/first-home-plan.webp" width="400" alt="The planner showing a made-up example: first home around Mar 2030, at 27"></a></td>
     <td><h3>First home plan</h3><p>I like to plan ahead, and my main goal is to own a home before I’m 30, so I built this to help me get there. It works out when you could buy your first home in New Zealand from your pay, savings and deposit, and shows what’s holding it back.</p><p><a href="https://www.romartdanganan.com/first-home-plan/">Try it</a></p></td>
   </tr>
   <tr>
@@ -29,7 +29,7 @@ I build software and AI tools, and I like finding out why something is slow or c
     <td><h3>Few-shot segmentation</h3><p>Can AI pick something out of a picture after seeing it once? For a university research project I trained 90 models to compare ways of doing it, then used statistics to check the results weren’t luck. The most accurate method won, but a simpler one was about 19 times faster.</p><p><a href="https://github.com/romartdanganan/few-shot-segmentation/blob/main/report/few-shot-segmentation-report.pdf">Read the report</a> &nbsp;·&nbsp; <a href="https://github.com/romartdanganan/few-shot-segmentation">Code</a></p></td>
   </tr>
   <tr>
-    <td width="46%"><a href="https://www.romartdanganan.com/analyst-week/"><img src="images/analyst-week.webp" width="400" alt="A database query and a chart of daily orders, beside a sheet of notes with the checked facts highlighted"></a></td>
+    <td width="46%"><a href="https://www.romartdanganan.com/analyst-week/"><img src="images/analyst-week.webp" width="400" alt="A question about daily orders, three possible answers, and a bar for each day"></a></td>
     <td><h3>Analyst week</h3><p>I wanted to build my analyst skills, so I made up an outdoor shop with problems to solve. Try seven jobs, from data and fraud to credit risk and product: question the staff, dig through a working database with SQL, and send your manager a report. They reply to every part of it.</p><p><a href="https://www.romartdanganan.com/analyst-week/">Try it</a></p></td>
   </tr>
   <tr>
